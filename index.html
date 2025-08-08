@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPC Mesoanalysis Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="controls">
+      <h2>SPC Mesoanalysis</h2>
+
+      <label for="product">Product:</label>
+      <select id="product"></select>
+
+      <label for="sector">Sector:</label>
+      <select id="sector"></select>
+
+      <label for="time-slider">Time (Past & Forecast):</label>
+      <input type="range" id="time-slider" min="-24" max="6" step="1" value="0" />
+      <div id="time-label">Now</div>
+
+      <button id="loadBtn">Load Image</button>
+      <button id="resetTimeBtn">Reset to Current Observed</button>
+
+      <div id="error-msg" role="alert"></div>
+    </div>
+
+    <div id="image-container">
+      <img id="meso-image" alt="SPC Mesoanalysis" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
