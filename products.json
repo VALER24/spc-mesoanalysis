@@ -1,0 +1,162 @@
+{
+  "Observations": {
+    "bigsfc": { "title": "Surface Observations" },
+    "1kmv": { "title": "Visible Satellite" },
+    "rgnlrad": { "title": "Radar Base Reflectivity" }
+  },
+
+  "Surface": {
+    "pmsl": { "title": "MSL Pressure/Wind" },
+    "ttd": { "title": "Temp/Dewpt/Wind" },
+    "mcon": { "title": "Moisture Convergence" },
+    "thea": { "title": "Theta-E Advection" },
+    "mxth": { "title": "Mixing Ratio / Theta" },
+    "925mb": { "title": "925mb Analysis" },
+    "850mb": { "title": "850mb Analysis" },
+    "850mb2": { "title": "850mb Analysis (version 2)" },
+    "700mb": { "title": "700mb Analysis" },
+    "500mb": { "title": "500mb Analysis" },
+    "300mb": { "title": "300mb Analysis" }
+  },
+
+  "Thermodynamics": {
+    "sbcp": { "title": "CAPE - Surface Based" },
+    "mlcp": { "title": "CAPE - 100mb Mixed Layer" },
+    "mucp": { "title": "CAPE - Most Unstable / LPL Height" },
+    "eltm": { "title": "EL Temp/MUCAPE/MUCIN" },
+    "ncap": { "title": "CAPE - Normalized" },
+    "dcape": { "title": "CAPE - Downdraft" },
+    "muli": { "title": "Surface-based Lifted Index" },
+    "laps": { "title": "Mid-Level Lapse Rates" },
+    "lllr": { "title": "Low-Level Lapse Rates" },
+    "maxlr": { "title": "Max 2-6 km AGL Lapse Rate" },
+    "lclh": { "title": "LCL Height" },
+    "lfch": { "title": "LFC Height" },
+    "lfrh": { "title": "LCL-LFC Mean RH" },
+    "sbcp_chg": { "title": "3-hour Surface-Based CAPE Change" },
+    "sbcn_chg": { "title": "3-hour Surface-Based CIN Change" },
+    "mlcp_chg": { "title": "3-hour 100mb Mixed-Layer CAPE Change" },
+    "mucp_chg": { "title": "3-hour Most-Unstable CAPE Change" },
+    "lllr_chg": { "title": "3-hour Low-Level LR Change" },
+    "laps_chg": { "title": "6-hour Mid-Level LR Change" }
+  },
+
+  "Wind Shear": {
+    "eshr": { "title": "Bulk Shear - Effective" },
+    "shr6": { "title": "Bulk Shear - Sfc-6km" },
+    "shr8": { "title": "Bulk Shear - Sfc-8km" },
+    "shr3": { "title": "Bulk Shear - Sfc-3km" },
+    "srh1": { "title": "SR Helicity - Sfc-1km" },
+    "brns": { "title": "BRN Shear" },
+    "effh": { "title": "SR Helicity - Effective" },
+    "srh3": { "title": "SR Helicity - Sfc-3km" },
+    "srh5": { "title": "SR Helicity - Sfc-500m" },
+    "llsr": { "title": "SR Wind - Sfc-2km" },
+    "mlsr": { "title": "SR Wind - 4-6km" },
+    "ulsr": { "title": "SR Wind - 9-11km" },
+    "alsr": { "title": "SR Wind - Anvil Level" },
+    "mnwd": { "title": "850-300mb Mean Wind" },
+    "xover": { "title": "850 and 500mb Winds" },
+    "srh3_chg": { "title": "3hr Sfc-3km SR Helicity Change" },
+    "shr1_chg": { "title": "3hr Sfc-1km Bulk Shear Change" },
+    "shr6_chg": { "title": "3hr Sfc-6km Bulk Shear Change" },
+    "hodo": { "title": "Hodograph Map" }
+  },
+
+    "Composite Fields": {
+    "scp": { "title": "Supercell Composite" },
+    "lscp": { "title": "Supercell Composite (left-moving)" },
+    "stor": { "title": "Sgfnt Tornado (fixed layer)" },
+    "stpc": { "title": "Sgfnt Tornado (effective layer)" },
+    "stpc5": { "title": "Sgfnt Tornado (0-500m SRH)" },
+    "sigt1": { "title": "Cond. Prob. Sigtor (Eqn 1)" },
+    "sigt2": { "title": "Cond. Prob. Sigtor (Eqn 2)" },
+    "nstp": { "title": "Non-Supercell Tornado" },
+    "vtp3": { "title": "Violent Tornado Parameter (VTP)" },
+    "sigh": { "title": "Sgfnt Hail" },
+    "sars1": { "title": "SARS Hail Size" },
+    "sars2": { "title": "SARS Sig. Hail Percentage" },
+    "lghl": { "title": "Large Hail Parameter" },
+    "dcp": { "title": "Derecho Composite" },
+    "cbsig": { "title": "Craven/Brooks Sgfnt Severe" },
+    "brn": { "title": "Bulk Richardson Number" },
+    "mcsm": { "title": "MCS Maintenance" },
+    "mbcp": { "title": "Microburst Composite" },
+    "desp": { "title": "Enhanced Stretching Potential" },
+    "ehi1": { "title": "EHI - Sfc-1km" },
+    "ehi3": { "title": "EHI - Sfc-3km" },
+    "vgp3": { "title": "VGP - Sfc-3km" },
+    "crit": { "title": "Critical Angle" }
+    },
+
+  "Multi-Parameter Fields": {
+    "mlcp_eshr": { "title": "100mb Mixed-Layer CAPE / Effective Bulk Shear" },
+    "cpsh": { "title": "Most-Unstable CAPE / Effective Bulk Shear" },
+    "comp": { "title": "Most-Unstable LI / 850 & 500mb Winds" },
+    "lcls": { "title": "LCL Height / Sfc-1km SR Helicity" },
+    "lr3c": { "title": "Sfc-3km Lapse Rate / Sfc-3km MLCAPE" },
+    "3cape_shr3": { "title": "Bulk Shear - Sfc-3km / Sfc-3km MLCAPE" },
+    "3cvr": { "title": "Sfc Vorticity / Sfc-3km MLCAPE" },
+    "tdlr": { "title": "Sfc Dwpt / 700-500mb Lapse Rates" },
+    "hail": { "title": "Hail Parameters" },
+    "qlcs1": { "title": "Lowest 3km max. Theta-e diff., MUCAPE, and 0-3km vector shear" },
+    "qlcs2": { "title": "Lowest 3km max. Theta-e diff., MLCAPE, and 0-3km vector shear" }
+  },
+
+  "Heavy Rain": {
+    "pwtr": { "title": "Precipitable Water" },
+    "pwtr2": { "title": "Precipitable Water (w/850mb Moisture Transport Vector)" },
+    "tran": { "title": "850mb Moisture Transport" },
+    "tran_925": { "title": "925mb Moisture Transport" },
+    "tran_925-850": { "title": "925-850mb Moisture Transport" },
+    "prop": { "title": "Upwind Propagation Vector" },
+    "peff": { "title": "Precipitation Potential Placement" },
+    "mixr": { "title": "100mb Mean Mixing Ratio" }
+  },
+
+  "Winter Weather": {
+    "ptyp": { "title": "Precipitation Type" },
+    "fztp": { "title": "Near-Freezing Surface Temp." },
+    "swbt": { "title": "Surface Wet-Bulb Temp" },
+    "fzlv": { "title": "Freezing Level" },
+    "thck": { "title": "Critical Thickness" },
+    "epvl": { "title": "800-750mb EPVg" },
+    "epvm": { "title": "650-500mb EPVg" },
+    "les1": { "title": "Lake Effect Snow 1" },
+    "les2": { "title": "Lake Effect Snow 2" },
+    "snsq": { "title": "Snow Squall Parameter" },
+    "dend": { "title": "Dendritic Growth Layer Depth" },
+    "dendrh": { "title": "Dendritic Growth Layer RH" },
+    "ddrh": { "title": "Dendritic Growth Layer Depth & RH" },
+    "mxwb": { "title": "Max Wet Bulb Temperature" },
+    "skewt-winter": { "title": "Winter Skew-T Maps" }
+  },
+
+    "Fire Weather": {
+    "sfir": { "title": "Sfc RH, Temp, Wind" },
+    "fosb": { "title": "Fosberg Index" },
+    "lhan": { "title": "Low Altitude Haines Index" },
+    "mhan": { "title": "Mid Altitude Haines Index" },
+    "hhan": { "title": "High Altitude Haines Index" },
+    "lasi": { "title": "Lower Atmospheric Severity Index" }
+  },
+
+  "Classic": {
+    "ttot": { "title": "Total Totals" },
+    "kidx": { "title": "K-Index" },
+    "show": { "title": "Showalter Index" }
+  },
+
+  "Beta": {
+    "sherbe": { "title": "SHERBE" },
+    "moshe": { "title": "Modified SHERBE" },
+    "cwasp": { "title": "CWASP" },
+    "tehi": { "title": "Tornadic 0-1km EHI" },
+    "tts": { "title": "Tornadic Tilting & Stretching" },
+    "oprh": { "title": "OPRH" },
+    "ptstpe": { "title": "Prob EF0+ (conditional on RM supercell)" },
+    "pstpe": { "title": "Prob EF2+ (conditional on RM supercell)" },
+    "pvstpe": { "title": "Prob EF4+ (conditional on RM supercell)" },
+    "pw3k": { "title": "PW * 3kmRH" }
+  }
+}
